@@ -1,0 +1,53 @@
+---
+title: "Google Shopping Ads Certification Part 1"
+subtitle: "Foundations & Requirements"
+author: "Yujia Luo"
+date: "2026-07-31"
+format:
+  html:
+    embed-resources: true
+    toc: true
+    toc-depth: 2
+    theme: cosmo
+    code-fold: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+# Skillshop Module Completion
+
+The screenshot below shows completion of the three assigned Google Skillshop modules:
+
+1. Grow Your Retail Business with Google  
+2. Know How Shopping Ads Work  
+3. Identify Key Shopping Ad Requirements  
+
+![Completion of the three required Google Skillshop modules](skillshop_completion.png){fig-align="center" width="95%"}
+
+# CPP Farm Store Application Reflection
+
+Google Shopping Ads and free product listings could help CPP Farm Store reach customers by displaying products directly in Google Search with useful information such as product images, titles, prices, and availability. Instead of asking customers to search through the entire website, Shopping Ads can connect customers to individual product pages that match their needs. This would be especially useful for customers searching for fresh produce, dairy products, gift baskets, honey, eggs, and seasonal products. By improving product visibility, CPP Farm Store could attract customers who may not already know about the store and encourage more online and in-store purchases.
+
+The customer segment that would benefit most from improved online product discovery is local consumers who want fresh, locally sourced products but may not know which items are currently available. Busy students, faculty, nearby families, and health-conscious shoppers could use Google to quickly compare products before visiting the store. Online product listings could also help customers who are planning a visit and want to confirm prices, product availability, and store information in advance.
+
+Before using Shopping Ads, CPP Farm Store would need to prepare accurate and consistent product information. Each product should have a clear title, detailed description, high-quality image, correct price, availability status, and a working landing page. The information in Shopify should match the information submitted through the product feed. The website should also include clear shipping, pickup, return, contact, and payment information. Product pages should work well on mobile devices because many customers may search from their phones.
+
+CPP Farm Store may face several risks and challenges before using Shopping Ads. Product information may become outdated when seasonal products sell out or prices change. Inconsistent information between Shopify, the product feed, and the landing page could lead to item disapproval. Missing website policies or unclear store information could also create Merchant Center account issues. In addition, the farm store would need enough staff time to maintain product data, monitor account notifications, and correct problems before Google deadlines.
+
+Our group can apply these lessons directly to the Shopify Mini-Store, Product Feed, and Retail Media Setup deliverables. We should use consistent naming, accurate prices, strong product images, and complete descriptions across all products. We should organize products into useful collections such as Fresh Produce, Dairy & Refrigerated, and Pantry Essentials. We should also make sure every product page has a clear customer path from discovery to purchase or store visit. These improvements will make the mini-store more professional and better prepared for future Google Shopping Ads campaigns.
+
+# Conclusion
+
+Google Shopping Ads can help CPP Farm Store improve product discovery and connect local customers with relevant products. However, successful advertising depends on accurate product data, a strong ecommerce experience, and ongoing account maintenance. The group project should therefore focus on building reliable product pages, consistent product information, and a customer-friendly online shopping experience.
+
+# Appendix
+
+## GitHub Pages
+
+[View the published report](https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/)
+
+## GitHub Repository
+
+[View the GitHub repository](https://github.com/YOUR-USERNAME/YOUR-REPOSITORY)
